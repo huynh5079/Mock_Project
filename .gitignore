@@ -273,42 +273,30 @@ __pycache__/
 
 # End of https://www.toptal.com/developers/gitignore/api/aspnetcore
 
+# Custom Ignore Rules for ZestyBite Mock Project
+
+# Application Settings (Contains Secrets & Database Connection Strings)
 appsettings.json
 appsettings.Development.json
-.fake
+appsettings.*.json
+secrets.json
 
-ZestyBiteWebAppSolution/.vs
-ZestyBiteWebAppSolution/bin
-ZestyBiteWebAppSolution/obj
-
-
+# Ignore Solution/Project specific folders
 ZestyBiteWebAppSolution/.vs/
 ZestyBiteWebAppSolution/.vscode/
 ZestyBiteWebAppSolution/bin/
 ZestyBiteWebAppSolution/obj/
 
-# Ignore .github directory
-.github/
-
-# Ignore Visual Studio-related folders and files
-.vs/
-.vscode/
-
-# Ignore build output folders
-bin/
-obj/
-
-# Ignore user-specific files (VSCode, Visual Studio, etc.)
+# Common IDE/Editor folders
 .vscode/
 .idea/
+.github/
 
-# Ignore common system files
-.DS_Store             # macOS
-Thumbs.db             # Windows
-
-# Ignore logs, database files, and temporary files
+# General ignores
 *.log
 *.sql
 *.sqlite
 *.tmp
 *.bak
+.DS_Store
+Thumbs.db
